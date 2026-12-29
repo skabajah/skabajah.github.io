@@ -1,4 +1,4 @@
-# S. Kabajah Portfolio
+# <img src="./icons/sk.svg" height="40" style="vertical-align: middle; pointer-events: none;">Shadi Kabajah
 
 Welcome to my personal portfolio site — a curated collection of projects showcasing my work in data analytics, visualization, and web development. Built using HTML, CSS, and JavaScript, and hosted with GitHub Pages.
 
