@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio site — a curated collection of projects showcasing my work in data analytics, visualization, and web development. Built using HTML, CSS, and JavaScript, and hosted with GitHub Pages.
 
-<a href="https://skabajah.github.io"><img src="http://skabajah.github.io/icons/sk.svg" height="40" style="vertical-align: middle; pointer-events: none;"> Visit: https://skabajah.github.io</a>
+<a href="https://skabajah.github.io"><img src="http://skabajah.github.io/icons/sk.svg" height="40" style="vertical-align: middle; pointer-events: none;">https://skabajah.github.io</a>
 
 ## What You'll Find
 
