@@ -1,4 +1,4 @@
-# Shadi Kabajah
+# S. Kabajah
 
 Welcome to my personal portfolio site — a curated collection of projects showcasing my work in data analytics, visualization, and web development. Built using HTML, CSS, and JavaScript, and hosted with GitHub Pages.
 <div id="sk-io" style="display: grid" > 
